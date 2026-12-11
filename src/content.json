@@ -1,0 +1,109 @@
+{
+  "name": "Mohsin Ansari",
+  "email": "mohsinansari0705@gmail.com",
+  "github": "mohsinansari0705",
+  "x": "https://x.com/MohsinAnsari_",
+  "linkedin": "https://www.linkedin.com/in/mohsinansari0705",
+  "resume": "https://drive.google.com/file/d/1hkxQ2lOnUeUpqu4KA7DH2j3WS7NV41i0/view",
+  "web3formsKey": "d28a88bf-5b71-465d-a1d6-1686afabd3e8",
+  "headline": "I build backends and mobile apps people can use.",
+  "intro": "Co-founder of MedQuel, built by team GrayCode. I am a Software Engineer.",
+
+  "medquel": {
+    "text": "A gamified medical exam prep app for USMLE, NEET-PG, PLAB and MRCP on Android. I lead the 5-member GrayCode team.",
+    "playStore": "https://play.google.com/store/apps/details?id=com.medquel.app",
+    "flow": [
+      "Android and web",
+      "Nginx",
+      "GraphQL API on Cloud Run",
+      "Firestore",
+      "BigQuery",
+      "Pub/Sub",
+      "Badges and analytics"
+    ],
+    "decisions": [
+      [
+        "Cloud Run for the API",
+        "Managed and serverless, which suits a small team with unknown traffic."
+      ],
+      [
+        "Pub/Sub after quiz submission",
+        "Submitting a quiz does not wait for badges or analytics."
+      ],
+      [
+        "Excel ingestion into BigQuery",
+        "Editors add 5,500+ questions with a tool they already know."
+      ]
+    ]
+  },
+
+  "projects": [
+    {
+      "name": "GDGoC Platform",
+      "text": "Chapter website and admin panel with role-based access.",
+      "tags": ["React", "Vite", "Supabase"],
+      "code": "https://github.com/mohsinansari0705/GDGoC-Agra-Chapter-WebApp",
+      "live": "https://www.gdgagra.xyz"
+    },
+    {
+      "name": "Microservices Blog",
+      "text": "Event-driven services with an event bus and async moderation.",
+      "tags": ["TypeScript", "Node.js", "Docker"],
+      "code": "https://github.com/mohsinansari0705/microservices-blogs-app"
+    },
+    {
+      "name": "HydroSnap",
+      "text": "River level field app with QR checks and geofencing. Only Team GrayCode was selected from Agra for the SIH 2025 Grand Finale.",
+      "tags": ["React Native", "Expo", "Supabase", "PostgreSQL"],
+      "code": "https://github.com/mohsinansari0705/HydroSnap"
+    },
+    {
+      "name": "Document Q&A",
+      "text": "A RAG chatbot that answers from your uploaded files.",
+      "tags": ["Python", "LangChain", "Streamlit", "Groq"],
+      "code": "https://github.com/mohsinansari0705/File-QnA-Chatbot-using-RAG"
+    },
+    {
+      "name": "Dog Vision Classification",
+      "text": "End-to-end dog breed classification with transfer learning and custom image predictions.",
+      "tags": ["Python", "TensorFlow", "Keras", "Jupyter"],
+      "code": "https://github.com/mohsinansari0705/dog-vision-classification"
+    }
+  ],
+
+  "experience": [
+    ["Apr 2026 – now", "Co-founder & Lead Developer", "MedQuel"],
+    ["Jan – Feb 2026", "Software Engineer Intern", "Semibit Technologies"],
+    [
+      "Nov 2025 – Mar 2026",
+      "Head of Technical Team",
+      "GDG on Campus, Sharda University Agra"
+    ],
+    [
+      "2023 – 2026",
+      "BCA, Computer Science (82%)",
+      "Dr. Bhim Rao Ambedkar University"
+    ]
+  ],
+
+  "skills": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "React Native",
+    "Expo",
+    "React",
+    "Node.js",
+    "Express",
+    "GraphQL",
+    "FastAPI",
+    "PostgreSQL",
+    "Supabase",
+    "Firestore",
+    "BigQuery",
+    "Google Cloud",
+    "Play Console",
+    "Microservices",
+    "Docker"
+  ]
+}
